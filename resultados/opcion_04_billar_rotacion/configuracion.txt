@@ -1,0 +1,18 @@
+﻿CONFIGURACION - Billar 2D con rotacion y friccion
+m = 0.17 kg, R = 0.028575 m, I = 2/5 m R^2 = 5.5524e-05 kg·m^2
+v0 = 2.0 m/s (bola 1 en +x, bola 2 en reposo)
+e (rest. normal) = 0.95
+mu_bola: [0.0, 0.05, 0.1, 0.2, 0.3]
+beta: [0, 10, 20, 30, 40, 50, 60, 70, 80] grados
+N_REP = 5, sigma_v = 0.02 m/s, sigma_w = 0.5 rad/s
+Semilla = 42
+
+MODELO DE IMPULSO
+  n = (cos b, sin b)        linea de centros
+  t = (-sin b, cos b)       tangente
+  r1c = R n, r2c = -R n     contacto relativo a cada centro
+  vslip = (v1 + w1 x r1c) - (v2 + w2 x r2c)
+  Jn = -(1+e) * (m/2) * (v1-v2).n
+  Jt = stick si |Jt_stick| <= mu|Jn|, sliding si no
+  m_eff_t = m/7             para esferas iguales
+  v' = v + J/m, w' = w + (r x J)/I

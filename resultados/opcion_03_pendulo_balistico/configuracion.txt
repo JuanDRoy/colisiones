@@ -1,0 +1,16 @@
+﻿CONFIGURACION - Pendulo balistico
+m_bala   = 0.01 kg  (10 g)
+M_bloque = 2.0 kg
+g        = 9.81 m/s^2
+L        = 1.0 m
+sigma_h  = 0.002 m  (ruido de medicion)
+v_values = [100.0, 200.0, 300.0, 400.0, 500.0] m/s
+Repeticiones por v = 5
+Semilla = 42
+
+FORMULAS
+  V = m*v/(m+M)          (momento conservado)
+  h = V^2/(2g)           (energia conservada tras el choque)
+  v_rec = ((m+M)/m)*sqrt(2*g*h_med)
+  E_fin/E_in = m/(m+M)   (fraccion de energia que sobrevive)
+  phi = arccos(1 - h/L)  (angulo maximo del pendulo)

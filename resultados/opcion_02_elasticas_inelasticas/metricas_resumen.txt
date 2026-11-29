@@ -1,0 +1,14 @@
+﻿METRICAS AGREGADAS POR e (5 repeticiones)
+
+ e_verdadero	             err_p (%)	         E_perdida (%)	              e_medido
+        0.00	    2.480 ±  2.062	    23.39 ±   2.44	   0.0004 ± 0.0302
+        0.20	    3.961 ±  1.742	    25.35 ±   1.89	   0.2084 ± 0.0267
+        0.40	    3.404 ±  1.533	    21.84 ±   2.48	   0.4119 ± 0.0264
+        0.60	    3.702 ±  1.586	    16.46 ±   3.34	   0.5687 ± 0.0193
+        0.80	    3.647 ±  1.286	     7.64 ±   3.89	   0.8138 ± 0.0178
+        1.00	    4.904 ±  2.375	    -0.19 ±   4.70	   1.0132 ± 0.0550
+
+Interpretacion:
+  err_p ~ 0 en todo e   ->  momento se conserva siempre
+  E_perdida = 0 en e=1  ->  crece al reducir e
+  e_medido = e_verdadero dentro del ruido

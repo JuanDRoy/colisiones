@@ -1,0 +1,16 @@
+﻿CONFIGURACION - Colision 2D elastica vs inelastica
+m1 = 2.0 kg, m2 = 1.0 kg
+R1 = 5.0 cm, R2 = 5.0 cm
+v1_0 = [3.0, 0.0] m/s
+v2_0 = [0.0, 0.0] m/s
+beta (linea de centros) = 30.0°
+sigma_v = 0.05 m/s
+e_values = [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+Repeticiones por e = 5
+Semilla = 42
+
+FORMULAS (sin friccion, impulso normal)
+v1n' = (m1*v1n + m2*v2n + e*m2*(v2n - v1n)) / (m1+m2)
+v2n' = (m1*v1n + m2*v2n + e*m1*(v1n - v2n)) / (m1+m2)
+v1t' = v1t, v2t' = v2t
+e = (v2n' - v1n') / (v1n - v2n)

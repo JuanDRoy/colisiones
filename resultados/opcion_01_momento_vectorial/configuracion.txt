@@ -1,0 +1,12 @@
+﻿=== CONFIGURACIÓN ===
+r0_true      = 52.3 cm
+phi_true     = 50.0°
+theta1_true  = -40.0°   (perpendicular a θ2)
+theta2_true  = 50.0°
+r1_true      = 40.064 cm
+r2_true      = 33.618 cm
+Verificación r1² + r2² = r0²  →  52.300 cm
+Ruido magnitud σ = 0.2 cm   |   ruido ángulo σ = 1.0°
+Semilla          = 42
+Encoding         = utf-8-sig (UTF-8 con BOM)
+Modo ASCII       = False

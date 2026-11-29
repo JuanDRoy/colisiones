@@ -1,0 +1,6 @@
+﻿=== MÉTRICAS AGREGADAS (5 repeticiones) ===
+Error porcentual medio   : 0.932 % ± 1.058
+Ángulo medio P1↔P2       : 89.25° ± 1.63   (esperado 90°)
+Error máximo / mínimo    : 2.668 % / 0.157 %
+P_final medio            : 52.509 cm ± 0.728
+Desviación media |r0 − P_final| : 0.487 cm

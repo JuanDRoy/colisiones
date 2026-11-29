@@ -1,0 +1,42 @@
+﻿=== DATOS EXPERIMENTALES SIMULADOS (5 REPETICIONES) ===
+
+--- REPETICIÓN 1 ---
+P_inicial    : r = 52.68 cm, θ = 0.0°, x = 52.68, y = 0.00
+P_incidente  : r = 39.74 cm, θ = -39.0°, x = 30.88, y = -25.02
+P_blanco     : r = 33.19 cm, θ = 48.7°, x = 21.90, y = 24.94
+Suma escalar : 72.93 cm   |   P_final (vector): 52.78 cm
+Error        : |r0 − P_final| / r0 = 0.18%
+Ángulo P1↔P2 : 87.7°   (esperado 90°)
+
+--- REPETICIÓN 2 ---
+P_inicial    : r = 52.17 cm, θ = 0.0°, x = 52.17, y = 0.00
+P_incidente  : r = 40.28 cm, θ = -39.2°, x = 31.20, y = -25.46
+P_blanco     : r = 33.79 cm, θ = 51.5°, x = 21.04, y = 26.44
+Suma escalar : 74.06 cm   |   P_final (vector): 52.25 cm
+Error        : |r0 − P_final| / r0 = 0.16%
+Ángulo P1↔P2 : 90.7°   (esperado 90°)
+
+--- REPETICIÓN 3 ---
+P_inicial    : r = 51.98 cm, θ = 0.0°, x = 51.98, y = 0.00
+P_incidente  : r = 40.45 cm, θ = -40.7°, x = 30.68, y = -26.35
+P_blanco     : r = 33.27 cm, θ = 49.7°, x = 21.52, y = 25.38
+Suma escalar : 73.72 cm   |   P_final (vector): 52.21 cm
+Error        : |r0 − P_final| / r0 = 0.45%
+Ángulo P1↔P2 : 90.4°   (esperado 90°)
+
+--- REPETICIÓN 4 ---
+P_inicial    : r = 52.32 cm, θ = 0.0°, x = 52.32, y = 0.00
+P_incidente  : r = 39.50 cm, θ = -39.3°, x = 30.58, y = -24.99
+P_blanco     : r = 33.48 cm, θ = 50.9°, x = 21.10, y = 26.00
+Suma escalar : 72.98 cm   |   P_final (vector): 51.69 cm
+Error        : |r0 − P_final| / r0 = 1.20%
+Ángulo P1↔P2 : 90.2°   (esperado 90°)
+
+--- REPETICIÓN 5 ---
+P_inicial    : r = 52.22 cm, θ = 0.0°, x = 52.22, y = 0.00
+P_incidente  : r = 40.09 cm, θ = -38.2°, x = 31.51, y = -24.78
+P_blanco     : r = 33.73 cm, θ = 49.1°, x = 22.10, y = 25.49
+Suma escalar : 73.82 cm   |   P_final (vector): 53.62 cm
+Error        : |r0 − P_final| / r0 = 2.67%
+Ángulo P1↔P2 : 87.2°   (esperado 90°)
+

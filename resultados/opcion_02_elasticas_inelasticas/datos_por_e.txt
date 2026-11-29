@@ -1,0 +1,212 @@
+﻿COLISIONES - barrido de e (5 repeticiones por e)
+
+e verdadero = 0.00
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [2.250, -0.433] m/s
+  v2 despues : [1.500, 0.866] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 6.7500 J (perdida 25.00%)
+
+  Rep 1:
+    |p_in|  = 6.0824  |p_fin| = 6.0556  err = 0.8924%
+    E_in    = 9.1531  E_fin = 6.8633  perdida = 25.02%
+    e medido = 0.0406 (verdadero 0.00)
+
+  Rep 2:
+    |p_in|  = 5.9300  |p_fin| = 5.9420  err = 4.2250%
+    E_in    = 8.8610  E_fin = 6.7470  perdida = 23.86%
+    e medido = -0.0196 (verdadero 0.00)
+
+  Rep 3:
+    |p_in|  = 5.8534  |p_fin| = 6.1507  err = 5.1527%
+    E_in    = 8.7025  E_fin = 7.0410  perdida = 19.09%
+    e medido = -0.0343 (verdadero 0.00)
+
+  Rep 4:
+    |p_in|  = 5.8881  |p_fin| = 5.9102  err = 0.6801%
+    E_in    = 8.8393  E_fin = 6.6684  perdida = 24.56%
+    e medido = 0.0205 (verdadero 0.00)
+
+  Rep 5:
+    |p_in|  = 6.0421  |p_fin| = 5.9574  err = 1.4475%
+    E_in    = 9.0015  E_fin = 6.8027  perdida = 24.43%
+    e medido = -0.0049 (verdadero 0.00)
+
+e verdadero = 0.20
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [2.100, -0.520] m/s
+  v2 despues : [1.800, 1.039] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 6.8400 J (perdida 24.00%)
+
+  Rep 1:
+    |p_in|  = 6.0681  |p_fin| = 5.8291  err = 3.9533%
+    E_in    = 9.2231  E_fin = 6.5888  perdida = 28.56%
+    e medido = 0.2297 (verdadero 0.20)
+
+  Rep 2:
+    |p_in|  = 6.0537  |p_fin| = 5.9848  err = 5.1297%
+    E_in    = 9.1115  E_fin = 6.8117  perdida = 25.24%
+    e medido = 0.2346 (verdadero 0.20)
+
+  Rep 3:
+    |p_in|  = 5.9327  |p_fin| = 5.8973  err = 1.7311%
+    E_in    = 8.7516  E_fin = 6.5913  perdida = 24.68%
+    e medido = 0.1857 (verdadero 0.20)
+
+  Rep 4:
+    |p_in|  = 6.0805  |p_fin| = 6.0542  err = 2.8778%
+    E_in    = 9.2513  E_fin = 7.0664  perdida = 23.62%
+    e medido = 0.2171 (verdadero 0.20)
+
+  Rep 5:
+    |p_in|  = 5.8688  |p_fin| = 6.0147  err = 6.1125%
+    E_in    = 9.0048  E_fin = 6.7840  perdida = 24.66%
+    e medido = 0.1750 (verdadero 0.20)
+
+e verdadero = 0.40
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [1.950, -0.606] m/s
+  v2 despues : [2.100, 1.212] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 7.1100 J (perdida 21.00%)
+
+  Rep 1:
+    |p_in|  = 6.0519  |p_fin| = 5.9650  err = 1.6076%
+    E_in    = 8.9376  E_fin = 7.1023  perdida = 20.54%
+    e medido = 0.4456 (verdadero 0.40)
+
+  Rep 2:
+    |p_in|  = 5.9527  |p_fin| = 5.9111  err = 3.5258%
+    E_in    = 8.8436  E_fin = 6.8674  perdida = 22.35%
+    e medido = 0.4002 (verdadero 0.40)
+
+  Rep 3:
+    |p_in|  = 6.0299  |p_fin| = 5.8419  err = 3.5129%
+    E_in    = 9.0893  E_fin = 6.7813  perdida = 25.39%
+    e medido = 0.4103 (verdadero 0.40)
+
+  Rep 4:
+    |p_in|  = 6.0784  |p_fin| = 5.9298  err = 2.6202%
+    E_in    = 8.9566  E_fin = 6.9664  perdida = 22.22%
+    e medido = 0.3762 (verdadero 0.40)
+
+  Rep 5:
+    |p_in|  = 6.0021  |p_fin| = 6.0542  err = 5.7555%
+    E_in    = 9.0334  E_fin = 7.3454  perdida = 18.69%
+    e medido = 0.4274 (verdadero 0.40)
+
+e verdadero = 0.60
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [1.800, -0.693] m/s
+  v2 despues : [2.400, 1.386] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 7.5600 J (perdida 16.00%)
+
+  Rep 1:
+    |p_in|  = 6.1514  |p_fin| = 6.0122  err = 6.1552%
+    E_in    = 9.2459  E_fin = 7.3703  perdida = 20.29%
+    e medido = 0.5502 (verdadero 0.60)
+
+  Rep 2:
+    |p_in|  = 5.9326  |p_fin| = 5.8491  err = 3.2278%
+    E_in    = 9.0336  E_fin = 7.3405  perdida = 18.74%
+    e medido = 0.5995 (verdadero 0.60)
+
+  Rep 3:
+    |p_in|  = 5.9631  |p_fin| = 5.9440  err = 3.9333%
+    E_in    = 8.7695  E_fin = 7.3379  perdida = 16.32%
+    e medido = 0.5688 (verdadero 0.60)
+
+  Rep 4:
+    |p_in|  = 5.9642  |p_fin| = 6.0649  err = 1.7848%
+    E_in    = 9.0838  E_fin = 7.6886  perdida = 15.36%
+    e medido = 0.5702 (verdadero 0.60)
+
+  Rep 5:
+    |p_in|  = 5.9467  |p_fin| = 6.1275  err = 3.4102%
+    E_in    = 8.7980  E_fin = 7.7771  perdida = 11.60%
+    e medido = 0.5548 (verdadero 0.60)
+
+e verdadero = 0.80
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [1.650, -0.779] m/s
+  v2 despues : [2.700, 1.559] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 8.1900 J (perdida 9.00%)
+
+  Rep 1:
+    |p_in|  = 5.9606  |p_fin| = 6.1389  err = 3.3976%
+    E_in    = 8.7140  E_fin = 8.5837  perdida = 1.50%
+    e medido = 0.8286 (verdadero 0.80)
+
+  Rep 2:
+    |p_in|  = 5.9321  |p_fin| = 6.0066  err = 3.4700%
+    E_in    = 8.9298  E_fin = 8.2538  perdida = 7.57%
+    e medido = 0.8015 (verdadero 0.80)
+
+  Rep 3:
+    |p_in|  = 5.9947  |p_fin| = 6.0093  err = 5.7316%
+    E_in    = 9.0185  E_fin = 8.2576  perdida = 8.44%
+    e medido = 0.7906 (verdadero 0.80)
+
+  Rep 4:
+    |p_in|  = 6.0017  |p_fin| = 5.8940  err = 3.4494%
+    E_in    = 8.9346  E_fin = 8.1835  perdida = 8.41%
+    e medido = 0.8329 (verdadero 0.80)
+
+  Rep 5:
+    |p_in|  = 6.0310  |p_fin| = 5.9147  err = 2.1864%
+    E_in    = 9.0684  E_fin = 7.9546  perdida = 12.28%
+    e medido = 0.8155 (verdadero 0.80)
+
+e verdadero = 1.00
+  v1 antes   : [3.000, 0.000] m/s
+  v2 antes   : [0.000, 0.000] m/s
+  v1 despues : [1.500, -0.866] m/s
+  v2 despues : [3.000, 1.732] m/s
+  |p_in|     = 6.0000 kg·m/s
+  |p_fin|    = 6.0000 kg·m/s
+  E_in       = 9.0000 J
+  E_fin      = 9.0000 J (perdida -0.00%)
+
+  Rep 1:
+    |p_in|  = 6.0909  |p_fin| = 5.8884  err = 4.4073%
+    E_in    = 9.1113  E_fin = 9.0039  perdida = 1.18%
+    e medido = 1.0634 (verdadero 1.00)
+
+  Rep 2:
+    |p_in|  = 6.0961  |p_fin| = 6.0805  err = 5.5603%
+    E_in    = 9.1943  E_fin = 9.1093  perdida = 0.92%
+    e medido = 0.9558 (verdadero 1.00)
+
+  Rep 3:
+    |p_in|  = 5.8985  |p_fin| = 6.2715  err = 7.5118%
+    E_in    = 8.7701  E_fin = 9.4981  perdida = -8.30%
+    e medido = 0.9830 (verdadero 1.00)
+
+  Rep 4:
+    |p_in|  = 5.9563  |p_fin| = 5.8925  err = 1.1473%
+    E_in    = 8.8634  E_fin = 8.7462  perdida = 1.32%
+    e medido = 0.9836 (verdadero 1.00)
+
+  Rep 5:
+    |p_in|  = 6.1118  |p_fin| = 5.7647  err = 5.8909%
+    E_in    = 9.0210  E_fin = 8.6664  perdida = 3.93%
+    e medido = 1.0803 (verdadero 1.00)
+

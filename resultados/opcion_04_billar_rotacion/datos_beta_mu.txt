@@ -1,0 +1,65 @@
+﻿BILLAR 2D - barrido beta x mu (5 repeticiones por celda)
+
+===== beta = 0° =====
+  mu=0.00 [sticking]  theta2= +0.000°  w2= +0.0000 rad/s  E_loss= 4.875%  dL=+0.00e+00
+  mu=0.05 [sticking]  theta2= +0.000°  w2= +0.0000 rad/s  E_loss= 4.875%  dL=+0.00e+00
+  mu=0.10 [sticking]  theta2= +0.000°  w2= +0.0000 rad/s  E_loss= 4.875%  dL=+0.00e+00
+  mu=0.20 [sticking]  theta2= +0.000°  w2= +0.0000 rad/s  E_loss= 4.875%  dL=+0.00e+00
+  mu=0.30 [sticking]  theta2= +0.000°  w2= +0.0000 rad/s  E_loss= 4.875%  dL=+0.00e+00
+
+===== beta = 10° =====
+  mu=0.00 [sliding ]  theta2=+10.000°  w2= +0.0000 rad/s  E_loss= 4.728%  dL=+5.90e-19
+  mu=0.05 [sticking]  theta2= +8.520°  w2= +4.3407 rad/s  E_loss= 5.159%  dL=+6.51e-19
+  mu=0.10 [sticking]  theta2= +8.520°  w2= +4.3407 rad/s  E_loss= 5.159%  dL=+6.51e-19
+  mu=0.20 [sticking]  theta2= +8.520°  w2= +4.3407 rad/s  E_loss= 5.159%  dL=+6.51e-19
+  mu=0.30 [sticking]  theta2= +8.520°  w2= +4.3407 rad/s  E_loss= 5.159%  dL=+6.51e-19
+
+===== beta = 20° =====
+  mu=0.00 [sliding ]  theta2=+20.000°  w2= +0.0000 rad/s  E_loss= 4.305%  dL=-3.12e-19
+  mu=0.05 [sliding ]  theta2=+17.138°  w2= +8.0158 rad/s  E_loss= 5.969%  dL=+0.00e+00
+  mu=0.10 [sticking]  theta2=+16.947°  w2= +8.5494 rad/s  E_loss= 5.976%  dL=-2.17e-19
+  mu=0.20 [sticking]  theta2=+16.947°  w2= +8.5494 rad/s  E_loss= 5.976%  dL=-2.17e-19
+  mu=0.30 [sticking]  theta2=+16.947°  w2= +8.5494 rad/s  E_loss= 5.976%  dL=-2.17e-19
+
+===== beta = 30° =====
+  mu=0.00 [sliding ]  theta2=+30.000°  w2= +0.0000 rad/s  E_loss= 3.656%  dL=-3.12e-19
+  mu=0.05 [sliding ]  theta2=+27.138°  w2= +7.3874 rad/s  E_loss= 6.630%  dL=+0.00e+00
+  mu=0.10 [sticking]  theta2=+25.165°  w2=+12.4984 rad/s  E_loss= 7.228%  dL=-6.51e-19
+  mu=0.20 [sticking]  theta2=+25.165°  w2=+12.4984 rad/s  E_loss= 7.228%  dL=-6.51e-19
+  mu=0.30 [sticking]  theta2=+25.165°  w2=+12.4984 rad/s  E_loss= 7.228%  dL=-6.51e-19
+
+===== beta = 40° =====
+  mu=0.00 [sliding ]  theta2=+40.000°  w2= +0.0000 rad/s  E_loss= 2.861%  dL=-3.12e-19
+  mu=0.05 [sliding ]  theta2=+37.138°  w2= +6.5345 rad/s  E_loss= 6.685%  dL=+7.59e-19
+  mu=0.10 [sliding ]  theta2=+34.289°  w2=+13.0690 rad/s  E_loss= 8.558%  dL=+6.51e-19
+  mu=0.20 [sticking]  theta2=+32.991°  w2=+16.0677 rad/s  E_loss= 8.763%  dL=+6.51e-19
+  mu=0.30 [sticking]  theta2=+32.991°  w2=+16.0677 rad/s  E_loss= 8.763%  dL=+6.51e-19
+
+===== beta = 50° =====
+  mu=0.00 [sliding ]  theta2=+50.000°  w2= -0.0000 rad/s  E_loss= 2.014%  dL=-8.67e-19
+  mu=0.05 [sliding ]  theta2=+47.138°  w2= +5.4831 rad/s  E_loss= 6.128%  dL=+6.51e-19
+  mu=0.10 [sliding ]  theta2=+44.289°  w2=+10.9662 rad/s  E_loss= 8.867%  dL=-2.17e-19
+  mu=0.20 [sticking]  theta2=+40.095°  w2=+19.1487 rad/s  E_loss=10.397%  dL=-4.34e-19
+  mu=0.30 [sticking]  theta2=+40.095°  w2=+19.1487 rad/s  E_loss=10.397%  dL=-4.34e-19
+
+===== beta = 60° =====
+  mu=0.00 [sliding ]  theta2=+60.000°  w2= +0.0000 rad/s  E_loss= 1.219%  dL=+0.00e+00
+  mu=0.05 [sliding ]  theta2=+57.138°  w2= +4.2651 rad/s  E_loss= 5.025%  dL=-6.51e-19
+  mu=0.10 [sliding ]  theta2=+54.289°  w2= +8.5302 rad/s  E_loss= 7.999%  dL=-3.25e-19
+  mu=0.20 [sliding ]  theta2=+48.690°  w2=+17.0604 rad/s  E_loss=11.452%  dL=-8.67e-19
+  mu=0.30 [sticking]  theta2=+45.760°  w2=+21.6479 rad/s  E_loss=11.933%  dL=-4.34e-19
+
+===== beta = 70° =====
+  mu=0.00 [sliding ]  theta2=+70.000°  w2= +0.0000 rad/s  E_loss= 0.570%  dL=+2.95e-19
+  mu=0.05 [sliding ]  theta2=+67.138°  w2= +2.9175 rad/s  E_loss= 3.509%  dL=-1.08e-19
+  mu=0.10 [sliding ]  theta2=+64.289°  w2= +5.8350 rad/s  E_loss= 6.059%  dL=-1.08e-19
+  mu=0.20 [sliding ]  theta2=+58.690°  w2=+11.6700 rad/s  E_loss= 9.991%  dL=+0.00e+00
+  mu=0.30 [sliding ]  theta2=+53.301°  w2=+17.5050 rad/s  E_loss=12.366%  dL=+2.17e-19
+
+===== beta = 80° =====
+  mu=0.00 [sliding ]  theta2=+80.000°  w2= +0.0000 rad/s  E_loss= 0.147%  dL=+0.00e+00
+  mu=0.05 [sliding ]  theta2=+77.138°  w2= +1.4813 rad/s  E_loss= 1.764%  dL=-8.13e-20
+  mu=0.10 [sliding ]  theta2=+74.289°  w2= +2.9625 rad/s  E_loss= 3.281%  dL=-5.42e-20
+  mu=0.20 [sliding ]  theta2=+68.690°  w2= +5.9250 rad/s  E_loss= 6.014%  dL=-2.17e-19
+  mu=0.30 [sliding ]  theta2=+63.301°  w2= +8.8875 rad/s  E_loss= 8.345%  dL=-2.17e-19
+
