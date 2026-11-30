@@ -1,0 +1,82 @@
+﻿=== BARRIDO DE Q  (M = 2.00 kg, m1/M = 0.50) ===
+
+--- Q = 2.000 J ---
+  v1 teórica = +1.4142 m/s   |   v1 medidas = +1.4191, +1.4626, +1.3791, +1.3978, +1.3946
+  v2 teórica = -1.4142 m/s   |   v2 medidas = -1.4874, -1.3994, -1.4012, -1.4140, -1.4259
+  v1 media = +1.4107 ± 0.0324 m/s
+  v2 media = -1.4256 ± 0.0362 m/s
+  Q recuperada = 2.0120 ± 0.0701 J  (verdadera 2.0000 J)
+  p residual   = -1.492e-02 ± 4.817e-02 kg·m/s
+
+--- Q = 6.222 J ---
+  v1 teórica = +2.4944 m/s   |   v1 medidas = +2.4237, +2.4734, +2.4773, +2.4543, +2.4864
+  v2 teórica = -2.4944 m/s   |   v2 medidas = -2.4742, -2.4001, -2.4857, -2.4816, -2.4982
+  v1 media = +2.4630 ± 0.0249 m/s
+  v2 media = -2.4680 ± 0.0389 m/s
+  Q recuperada = 6.0795 ± 0.1118 J  (verdadera 6.2222 J)
+  p residual   = -4.944e-03 ± 4.679e-02 kg·m/s
+
+--- Q = 10.444 J ---
+  v1 teórica = +3.2318 m/s   |   v1 medidas = +3.1358, +3.2305, +3.2348, +3.3549, +3.2222
+  v2 teórica = -3.2318 m/s   |   v2 medidas = -3.2167, -3.2335, -3.2902, -3.1746, -3.1942
+  v1 media = +3.2356 ± 0.0781 m/s
+  v2 media = -3.2219 ± 0.0442 m/s
+  Q recuperada = 10.4281 ± 0.2433 J  (verdadera 10.4444 J)
+  p residual   = +1.379e-02 ± 1.024e-01 kg·m/s
+
+--- Q = 14.667 J ---
+  v1 teórica = +3.8297 m/s   |   v1 medidas = +3.8693, +3.7842, +3.8998, +3.7596, +3.8591
+  v2 teórica = -3.8297 m/s   |   v2 medidas = -3.7202, -3.8792, -3.8580, -3.8247, -3.8549
+  v1 media = +3.8344 ± 0.0596 m/s
+  v2 media = -3.8274 ± 0.0630 m/s
+  Q recuperada = 14.6789 ± 0.2904 J  (verdadera 14.6667 J)
+  p residual   = +6.992e-03 ± 9.619e-02 kg·m/s
+
+--- Q = 18.889 J ---
+  v1 teórica = +4.3461 m/s   |   v1 medidas = +4.2686, +4.3496, +4.2930, +4.3698, +4.3002
+  v2 teórica = -4.3461 m/s   |   v2 medidas = -4.2686, -4.3853, -4.3622, -4.3055, -4.4077
+  v1 media = +4.3162 ± 0.0420 m/s
+  v2 media = -4.3459 ± 0.0575 m/s
+  Q recuperada = 18.7602 ± 0.3291 J  (verdadera 18.8889 J)
+  p residual   = -2.963e-02 ± 6.592e-02 kg·m/s
+
+--- Q = 23.111 J ---
+  v1 teórica = +4.8074 m/s   |   v1 medidas = +4.8188, +4.8728, +4.7270, +4.8166, +4.8204
+  v2 teórica = -4.8074 m/s   |   v2 medidas = -4.7683, -4.8692, -4.8734, -4.7813, -4.7926
+  v1 media = +4.8111 ± 0.0525 m/s
+  v2 media = -4.8170 ± 0.0504 m/s
+  Q recuperada = 23.1771 ± 0.3104 J  (verdadera 23.1111 J)
+  p residual   = -5.850e-03 ± 8.038e-02 kg·m/s
+
+--- Q = 27.333 J ---
+  v1 teórica = +5.2281 m/s   |   v1 medidas = +5.2407, +5.2455, +5.1941, +5.2397, +5.2428
+  v2 teórica = -5.2281 m/s   |   v2 medidas = -5.2638, -5.1348, -5.2044, -5.2877, -5.1953
+  v1 media = +5.2326 ± 0.0216 m/s
+  v2 media = -5.2172 ± 0.0604 m/s
+  Q recuperada = 27.3012 ± 0.3362 J  (verdadera 27.3333 J)
+  p residual   = +1.533e-02 ± 6.375e-02 kg·m/s
+
+--- Q = 31.556 J ---
+  v1 teórica = +5.6174 m/s   |   v1 medidas = +5.5687, +5.6568, +5.6754, +5.5764, +5.6656
+  v2 teórica = -5.6174 m/s   |   v2 medidas = -5.5968, -5.5763, -5.5226, -5.6297, -5.6551
+  v1 media = +5.6286 ± 0.0516 m/s
+  v2 media = -5.5961 ± 0.0510 m/s
+  Q recuperada = 31.5007 ± 0.3303 J  (verdadera 31.5556 J)
+  p residual   = +3.246e-02 ± 8.409e-02 kg·m/s
+
+--- Q = 35.778 J ---
+  v1 teórica = +5.9815 m/s   |   v1 medidas = +5.9370, +5.9407, +5.9776, +5.9985, +5.9953
+  v2 teórica = -5.9815 m/s   |   v2 medidas = -5.9401, -5.9808, -5.9088, -5.9947, -5.8454
+  v1 media = +5.9698 ± 0.0294 m/s
+  v2 media = -5.9340 ± 0.0600 m/s
+  Q recuperada = 35.4270 ± 0.3421 J  (verdadera 35.7778 J)
+  p residual   = +3.585e-02 ± 7.483e-02 kg·m/s
+
+--- Q = 40.000 J ---
+  v1 teórica = +6.3246 m/s   |   v1 medidas = +6.3558, +6.2817, +6.2710, +6.3487, +6.3134
+  v2 teórica = -6.3246 m/s   |   v2 medidas = -6.2889, -6.3009, -6.3282, -6.3669, -6.4003
+  v1 media = +6.3141 ± 0.0382 m/s
+  v2 media = -6.3370 ± 0.0464 m/s
+  Q recuperada = 40.0145 ± 0.3941 J  (verdadera 40.0000 J)
+  p residual   = -2.291e-02 ± 5.785e-02 kg·m/s
+

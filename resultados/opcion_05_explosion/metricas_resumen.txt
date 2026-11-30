@@ -1,0 +1,17 @@
+﻿=== MÉTRICAS AGREGADAS ===
+
+[Barrido de m1/M]
+  |p residual| medio      : 2.922e-02 kg·m/s
+  |p residual| máximo     : 7.460e-02 kg·m/s
+  |Q recuperada - Q| medio: 0.046 J
+
+[Barrido de Q]
+  |p residual| medio      : 1.827e-02 kg·m/s
+  |Q recuperada - Q| medio: 0.083 J
+  |Q recuperada - Q| máx  : 0.351 J
+
+[Caso 2D: 3 fragmentos a 120°]
+  |Σ p| medio             : 9.044e-02 kg·m/s
+  |Σ p| máximo            : 2.999e-01 kg·m/s
+  K_final medio           : 11.890 J  (Q = 12.000 J)
+  |K_final - Q| medio     : 0.149 J
